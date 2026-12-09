@@ -31,6 +31,9 @@ label{display:block;font-size:.75rem;font-weight:700;margin-bottom:.8rem}
 .field{display:flex;align-items:center;gap:.5rem;margin-top:.35rem;padding:0 .75rem;border-radius:10px;border:1px solid var(--line);background:rgba(10,6,32,.55)}
 .field:focus-within{border-color:var(--cyan)}
 .field input{flex:1;min-width:0;background:none;border:0;padding:.7rem 0;font-weight:400}
+.field input:-webkit-autofill,.field input:-webkit-autofill:hover,.field input:-webkit-autofill:focus,.field input:-webkit-autofill:active{
+  -webkit-box-shadow:0 0 0 1000px #100a2e inset;-webkit-text-fill-color:var(--ink);caret-color:var(--ink)
+}
 .field input::placeholder{color:#6f66a3}
 .ico{width:18px;height:18px;color:var(--muted);flex:none}
 .eye{background:none;border:0;padding:0;display:grid}
